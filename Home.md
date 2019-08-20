@@ -16,21 +16,31 @@ Electronic Fuel Injection has been in regular use in automotive engines for 20+ 
 
 ### Components
 
-- MicroSquirt
-- Quad Coil Pack
-- Sparkplug leads
-- Sparkplug adapters
-- Sparkplugs
-- Throttle body with backup gravity injector
-- Fuel Injectors
-- Fuel Injector bosses
-- Fuel lines
-- Fuel pump
-- Fuel manifold
-- Fuel pressure regulator
-- Manifold Pressure Sensor (MAP)
-- Air Temperature Sensor (AT)
-- Throttle Position Sensor (TPS)
-- Fuel Header tank
-- Backup magneto
-- Backup on/off fuel valve
+#### Electric
+* Wire
+* Fuse
+* Connection harnesses
+* MicroSquirt
+* Manifold Pressure Sensor (MAP)
+* Air Temperature Sensor (AT)
+* Throttle Position Sensor (TPS)
+
+#### Ignition
+* Quad Coil Pack
+* Sparkplug leads
+* Sparkplug adapters
+* Sparkplugs
+
+#### Fuel
+* Throttle body with backup gravity injector
+* Fuel Injectors
+* Fuel Injector bosses
+* Fuel lines
+* Fuel pump
+* Fuel manifold
+* Fuel pressure regulator
+
+#### Redundant backup system
+* Fuel Header tank
+* magneto
+* on/off fuel valve
