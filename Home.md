@@ -24,6 +24,7 @@ Electronic Fuel Injection has been in regular use in automotive engines for 20+ 
 * Manifold Pressure Sensor (MAP)
 * Air Temperature Sensor (AT)
 * Throttle Position Sensor (TPS)
+* Cylinder Head Temperature (CHT)
 
 #### Ignition
 * Quad Coil Pack
