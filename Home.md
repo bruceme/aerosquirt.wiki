@@ -8,6 +8,29 @@ First, this system is not "fail safe" and it does not fail gracefully.  A comple
 
 ## Why?
 
-Most aircraft are carburated.  While they work very well, they suffer from carb icing and the fuel/air mixture is very imprecise.  Mechanical fuel injection is common in newer aircraft especially.  These systems eliminate the icing concerns, and they can be tuned to improve fuel flow, the tuning is limitted.  Mechanical FI also suffers from difficult hot-starts as fuel is boiled in the fuel lines leading to the injectors.  This causes a rapid flooded start to starved idle as the void behind the fuel is consumed.  MFI is also relatively complex.
+Most aircraft are carburated.  While they work very well, they suffer from carb icing and the fuel/air mixture is very imprecise.  Mechanical fuel injection (MFI) is common in newer aircraft especially.  These systems eliminate the icing concerns, and they can be tuned to improve fuel flow, the tuning is limited.  MFI also suffers from difficult hot-starts as after shut-down the fuel in the lines boils dumping raw fuel into the intake ports and leaving a void behind it. This causes a "flooded start" which rapidly transitions to starved idle as the void behind the fuel is consumed.
 
-Electronic Fuel Injection has been in regular use in automotive engines for 20+ years. It has a good history and is generally well regarded.  It improves not only the fuel delivery for good clean starts on every start but very precise fuel air balancing for all power regimes is possible.  It also controls the spark advance and the two in concert can dramatically improve engine operation, reliability and efficiency.
+Electronic Fuel Injection has been in regular use in automotive engines for 20+ years. It has a good history and is generally well regarded.  It improves not only the fuel delivery for good clean starts on every start but very precise fuel air balancing for all power regimes is possible.  It also controls the spark advance and the two in concert can dramatically improve engine operation, reliability and efficiency.  EFI also alleviates "engine management" from the pilot's continuous duty.  The EFI controller is ensuring the correct fuel/air mixture is being delivered to the engine for any throttle, RPM and ambient air temperature and pressure.
+
+## System
+
+### Components
+
+- MicroSquirt
+- Quad Coil Pack
+- Sparkplug leads
+- Sparkplug adapters
+- Sparkplugs
+- Throttle body with backup gravity injector
+- Fuel Injectors
+- Fuel Injector bosses
+- Fuel lines
+- Fuel pump
+- Fuel manifold
+- Fuel pressure regulator
+- Manifold Pressure Sensor (MAP)
+- Air Temperature Sensor (AT)
+- Throttle Position Sensor (TPS)
+- Fuel Header tank
+- Backup magneto
+- Backup on/off fuel valve
