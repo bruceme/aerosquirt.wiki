@@ -17,14 +17,14 @@ Electronic Fuel Injection has been in regular use in automotive engines for 20+ 
 ### Components
 
 #### Electric
-* Wire
-* Fuse
-* Connection harnesses
 * MicroSquirt
 * Manifold Pressure Sensor (MAP)
 * Air Temperature Sensor (AT)
 * Throttle Position Sensor (TPS)
 * Cylinder Head Temperature (CHT)
+* Connection harnesses
+* Wire
+* Fuse
 
 #### Ignition
 * Quad Coil Pack
@@ -33,7 +33,7 @@ Electronic Fuel Injection has been in regular use in automotive engines for 20+ 
 * Sparkplugs
 
 #### Fuel
-* Throttle body with backup gravity injector
+* Throttle body with backup low-pressure injector
 * Fuel Injectors
 * Fuel Injector bosses
 * Fuel lines
