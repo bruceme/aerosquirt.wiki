@@ -45,3 +45,17 @@ Electronic Fuel Injection has been in regular use in automotive engines for 20+ 
 * Fuel Header tank
 * magneto
 * on/off fuel valve
+
+## EFI Failure and backup
+
+## Fuel System
+
+The EFI needs fuel to flow to the fuel rail distributor at a very precise pressure. To do this it uses a pressure regulator, that regulator sends excess fuel back to a small 2-3g emergency reserve header tank behind the firewall.  This tank, when full, recirculates back through the fuel valve selector switch to the source tank feeding the system.
+
+So in normal operation fuel flows from either the left or right tank, through the fuel valve, then a filter, then a constant duty electric fuel pump to the fuel rail out the regulator back to the emergency fuel tank then back through the second port in the fuel valve back to the fuel tank it came from.
+
+When the EFI system is disabled or fails
+
+## Throttle Body
+
+The throttle body is a critical aspect of the safety of this design.  It's one of the components required as a critical backup.  In normal use it only controls the manifold pressure to control total power output.  When the EFI component is disabled or malfunctioning, the throttle body will also meter emergency fuel under gravity to the manifold to allow the engine to continue to run until the emergency fuel reservoir is consumed in approximately 30 minutes.
