@@ -17,7 +17,7 @@ Electronic Fuel Injection has been in regular use in automotive engines for 20+ 
 ### Components
 
 #### Electric
-* MicroSquirt
+* Speeduino (EMS)
 * Manifold Pressure Sensor (MAP)
 * Air Temperature Sensor (AT)
 * Throttle Position Sensor (TPS)
