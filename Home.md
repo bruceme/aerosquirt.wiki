@@ -12,6 +12,22 @@ Most aircraft are carburated.  While they work very well, they suffer from carb 
 
 Electronic Fuel Injection has been in regular use in automotive engines for 20+ years. It has a good history and is generally well regarded.  It improves not only the fuel delivery for good clean starts on every start but very precise fuel air balancing for all power regimes is possible.  It also controls the spark advance and the two in concert can dramatically improve engine operation, reliability and efficiency.  EFI also alleviates "engine management" from the pilot's continuous duty.  The EFI controller is ensuring the correct fuel/air mixture is being delivered to the engine for any throttle, RPM and ambient air temperature and pressure.
 
+## Goals
+
+* Efficiency; Far better dynamic fuel balancing from mass-flow-trimmed sequential fuel injection. The induction system is very imbalanced, and it is difficult to statically trim injectors. Also, dynamic spark advance is another 5% improvement in BSFC.
+* Better and safer starts (especially hot)
+* Simpler pilot operation (no mixture knob to manage or leave too lean/rich by accident)
+* Better, cleaner, correctly-operating (detonation/pre-ignition) as the engine will always operating at ideal fuel/air mixture for the requested MAF/HP.
+
+## Non-goals:
+* Speed/Power (it is what it is, I'm not a power wonk)
+* Science project... not the place for it. Needs to just work
+* Go cheap
+
+## The engine
+
+A mechanically injected Lycoming IO-320-B2C of 160 rated horse power at 2700 RPM. It is air-cooled, horizontally opposed, 4-cylinder, normally aspirated of 320 cubic inch displacement. I am running a dual Garmin G3X Electronic Flight Instrumentation System (EFIS) with integrated Engine Monitoring System (EMS). That means all four cylinders are monitoring exhaust and cylinder head temp and I also have oil temperature (think H20 for air cooled), oil pressure, MAP, outside air temp, fuel pressure, fuel flow and tach.
+
 ## System
 
 ### Components
@@ -59,3 +75,9 @@ When the EFI system is disabled or fails
 ## Throttle Body
 
 The throttle body is a critical aspect of the safety of this design.  It's one of the components required as a critical backup.  In normal use it only controls the manifold pressure to control total power output.  When the EFI component is disabled or malfunctioning, the throttle body will also meter emergency fuel under gravity to the manifold to allow the engine to continue to run until the emergency fuel reservoir is consumed in approximately 30 minutes.
+
+## Engine Management Unit (EMU)
+
+I've researched many "after market" EFI / squirt / jolts projects.  I like the Speeduino Teensy 3.5 8x8.  I've chosen this board because it offers 4-cylinder trimming standard, includes a manifold pressure sensor and the entire project is open-source so I can read schematics and code.  There's also a strong and active community behind it.
+
+-Bruce
