@@ -79,5 +79,3 @@ The throttle body is a critical aspect of the safety of this design.  It's one o
 ## Engine Management Unit (EMU)
 
 I've researched many "after market" EFI / squirt / jolts projects.  I like the Speeduino Teensy 3.5 8x8.  I've chosen this board because it offers 4-cylinder trimming standard, includes a manifold pressure sensor and the entire project is open-source so I can read schematics and code.  There's also a strong and active community behind it.
-
--Bruce
